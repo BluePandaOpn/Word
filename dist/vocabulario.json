@@ -1,0 +1,201 @@
+{
+  "niveles": [
+    {
+      "numero": 1,
+      "nombre": "Nivel 1: Inicio",
+      "precio": 0,
+      "palabras": [
+        "PLATO", "MUNDO", "GATOS", "PERRO", "CABLE", "CASAS", "MESAS", "SILLAS", "AMIGO", "PADRE",
+        "MADRE", "HIJOS", "AGUAS", "FUEGO", "TIERRA", "ARBOL", "HOJAS", "RAMAS", "FLORES", "PLANTA",
+        "FRUTA", "VERDE", "LETRA", "FRASE", "LIBRO", "PAGINA", "PAPEL", "LAPIZ", "LINEA", "PUNTO",
+        "FORMA", "COLOR", "JUEGO", "NI\u00d1OS", "CHICOS", "GENTE", "LUGAR", "TIEMPO", "HORAS", "MESES",
+        "CARTA", "VISTA", "MANOS", "PASOS", "CALLE", "PLAZA", "CAMINO", "NORTE", "COCHE", "TRENES",
+        "BARCO", "AVION", "VIAJE", "RADIO", "TELEVISOR", "MUSEO", "FIESTA", "CINE", "TEATRO", "OBRAS",
+        "NUEVO", "VIEJO", "JOVEN", "BUENO", "MALO", "BELLO", "LINDO", "GRAN", "MINI", "ALTO",
+        "BAJO", "CORTO", "LARGO", "FELIZ", "TRISTE", "CALOR", "FRIO", "MANGO", "LIMON", "PERAS"
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "Nivel 2: Rutina",
+      "precio": 50,
+      "palabras": [
+        "BANCO", "CAMAS", "BA\u00d1OS", "ROPA", "SOPA", "CAFE", "TEAS", "PANES", "QUESO", "LECHE",
+        "HUEVO", "ARROZ", "CARNE", "POLLO", "PECES", "CENA", "LLAVE", "RELOJ", "TELEFONO", "PATIO",
+        "PORTON", "MUROS", "TECHO", "SUELO", "SALAS", "TORTA", "PLATO", "VASO", "JARRA", "COPID",
+        "TINTA", "FOTOS", "MARCO", "SILLA", "COJIN", "MANTA", "SABANA", "BOLSO", "SACO", "BOTAS",
+        "ROPA", "BLUSA", "SHORT", "GORRO", "FALDA", "MEDIA", "TRAJE", "PEINE", "JABON", "CREMA",
+        "AGUA", "DUCHA", "PISO", "TINA", "ESPEJO", "FOCO", "VATOR", "TOMA", "CLAVE", "WIFI",
+        "APLI", "CHAT", "MAILS", "FOTOS", "POSTS", "LINKS", "TEXTO", "AUDIO", "VIDEO", "CLIP"
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "Nivel 3: Ciudad",
+      "precio": 100,
+      "palabras": [
+        "AVENIDA", "PASEO", "PISTAS", "CRUCE", "ACERA", "FAROLA", "BANCO", "PARQUE", "KIOSKO", "TIENDA",
+        "BARRA", "LOCAL", "HOTEL", "MUSEO", "CINES", "MOTO", "AUTOS", "TAXIS", "BUSES", "METRO",
+        "PASAJERO", "TICKETS", "LINEA", "RUTAS", "MAPAS", "VIA", "RILES", "ANDEN", "RELOJ", "TORRE",
+        "REJAS", "LUCES", "LEON", "PILA", "BOMBA", "FUENTX", "CA\u00d1O", "POZO", "ALBA\u00d1IL", "CASCO",
+        "OBRAS", "PLANO", "GRUA", "CAMION", "ARENA", "PIEDR", "CALES", "VALLA", "TAPAS", "AVISO",
+        "SE\u00d1AL", "MULTA", "FRENOS", "MOTOR", "BUJIA", "LLATA", "FAROS", "GASID", "PEAJE", "RADAR",
+        "POSTE", "MALLA", "SIRENA", "ALERTA", "FUEGO", "HUMOS", "CAMILLERO", "GRADO", "PLACA", "PATRULLA"
+      ]
+    },
+    {
+      "numero": 4,
+      "nombre": "Nivel 4: Flora",
+      "precio": 150,
+      "palabras": [
+        "PINOS", "CEDRO", "ROBLE", "OLIVO", "PALMA", "ABETO", "SAUCE", "ALAMO", "CITRO", "RAMOS",
+        "TRONCO", "RAICES", "FRUTO", "SEMIY", "PI\u00d1ON", "BROTE", "TALLO", "YEMAS", "PETALO", "ROSA",
+        "CLAVEL", "LIRIO", "TULIP", "ORQUI", "MARGARITA", "DAHLI", "LOTID", "MALVA", "JASMIN", "OLIVO",
+        "TRIGO", "ARROZ", "MAICES", "AVENA", "CEBAD", "CENTE", "HAYAS", "POLEO", "MENTA", "ANISES",
+        "LAUREL", "TIMOL", "SALVI", "ALBAH", "ORTIG", "MALVA", "CARDID", "ZARZA", "PODAS", "HUERTO",
+        "TIERR", "ABONO", "RIEGO", "SURCO", "PALA", "RASTRILLO", "TIJER", "FLORAL", "VERDOR", "SELVAS",
+        "BOSQUE", "MONTE", "PRADO", "VALLE", "LIQUEN", "HONGID", "CHAMP", "SETAS", "MUGOS", "HELECH"
+      ]
+    },
+    {
+      "numero": 5,
+      "nombre": "Nivel 5: Oficios",
+      "precio": 200,
+      "palabras": [
+        "CHEF", "CAJERO", "MOZO", "COCID", "BARISTA", "PANAD", "MEDIC", "RELOJERO", "SANTID", "SASTRE",
+        "MODISTA", "TEJED", "HILAD", "TINTOR", "PINTOR", "POETA", "AUTOR", "MENSAJERO", "GUIA", "CHOFER",
+        "PILOTO", "MARINO", "FISCO", "JUEZ", "FISCAL", "NOTARIO", "ABOGAD", "PERITO", "POLICI", "AGENTE",
+        "ESPIA", "GUARDIA", "SERENO", "MINERO", "OBRERO", "PEON", "FIERRO", "MECANIC", "SOLDAD", "TALLER",
+        "FISIO", "FARMA", "DENTISTA", "OCULI", "NUTRI", "VETERI", "AGRONO", "FISIC", "QUIMIC", "BIOLO",
+        "PROFE", "DOCENTE", "UTILD", "BEDEL", "RELAX", "COACH", "SOCIOL", "FILOS", "TEOLO", "CURA",
+        "MONJE", "PASTOR", "RABID", "GURU", "CHAMAN", "BRUJO", "MAGO", "ILUSI", "ACTOR", "MIMOS"
+      ]
+    },
+    {
+      "numero": 6,
+      "nombre": "Nivel 6: Espacio",
+      "precio": 300,
+      "palabras": [
+        "ASTRO", "MARTE", "VENUS", "COMENTA", "ORBIT", "SOLAR", "LUNAR", "FASES", "CRATER", "MANCH",
+        "POLOS", "ROCAS", "GASES", "HELIO", "HYDRO", "NEBUL", "GALAX", "COSMO", "UNIVERSO", "VACIO",
+        "RAYOS", "ONDAS", "SUREA", "NORTE", "RADAR", "SONDA", "COHET", "NAVES", "TRAJE", "CASCO",
+        "NUBES", "CUMUL", "ESTRATO", "CIRRO", "AURORA", "BOREAL", "NIDID", "POLVO", "MATEY", "MASAS",
+        "GRAVI", "PESO", "ORBITA", "ATRAX", "ALINEA", "ECLIP", "ZENIT", "NADIR", "APOGE", "PERIG",
+        "ALPHA", "BETAS", "GAMMA", "DELTA", "OMEGA", "SIGMA", "EPSIL", "ZODIA", "ARIES", "TAURO",
+        "GEMIN", "CANCE", "LEON", "VIRGO", "LIBRA", "ESCOR", "SAGIT", "CAPRI", "ACUAR", "PISCIS"
+      ]
+    },
+    {
+      "numero": 7,
+      "nombre": "Nivel 7: Sonidos",
+      "precio": 400,
+      "palabras": [
+        "RUIDO", "CANTO", "GRITO", "PIANO", "RITMO", "AUDIO", "VOCES", "ECOS", "TONO", "NOTAS",
+        "CLAVE", "ESCALA", "ACORD", "MELOD", "TIMBR", "SONAR", "OIR", "ESCUCH", "SORDID", "MUDID",
+        "SUREO", "BASS", "TREBLE", "MIDID", "MIXID", "REVER", "DELAY", "LOOPID", "BEATS", "TEMPO",
+        "COROS", "SOLO", "DUETO", "TRIO", "CUART", "BANDA", "ORQUE", "FLAUT", "VIOLI", "VIOLA",
+        "CELLO", "ARPAS", "GUITI", "BAJOS", "TAMBO", "BATER", "PLATID", "MICID", "AMPLI", "CONSOLA",
+        "VIBRAR", "RESONAR", "CANTAR", "TOCAR", "SILBAR", "MURMUR", "HABLAR", "CHARLAR", "DISCU", "DEBATE",
+        "CECEO", "SADID", "AGUDID", "GRAVID", "TENOR", "SOPRA", "ALTO", "BAJO", "BARIT", "FALSET"
+      ]
+    },
+    {
+      "numero": 8,
+      "nombre": "Nivel 8: Marítimo",
+      "precio": 500,
+      "palabras": [
+        "BARCO", "PLAYA", "MAREA", "CORAL", "BUCEO", "PECES", "ALGAS", "ARENA", "OLAS", "AGUAS",
+        "COSTA", "BAHIA", "PUERT", "FARID", "ANCLA", "MOLID", "REMO", "VELAS", "TIMON", "CASCO",
+        "CUBIER", "PROA", "POPA", "BABOR", "ESTRIBOR", "NUDOS", "MILLA", "CARTA", "SUREA", "DERRO",
+        "ISLAS", "CAYOS", "ATOLON", "ARREC", "PELIC", "GAVIO", "DELFI", "ORCAS", "BALLEN", "TIBUR",
+        "RAYAS", "MANTA", "PULPO", "CALAM", "MEDUS", "ERISO", "OSTRAS", "MEJIL", "ALMEJ", "CANGRE",
+        "LANGO", "GAMBA", "PESCA", "REDES", "ANZUE", "CEBOS", "RELAX", "SOLAR", "BRISA", "CLIMA",
+        "CALID", "FRESC", "HUME", "SALIN", "YODO", "FONDO", "FOSA", "ABISO", "BUQUE", "CANOA"
+      ]
+    },
+    {
+      "numero": 9,
+      "nombre": "Nivel 9: Abstracción",
+      "precio": 650,
+      "palabras": [
+        "LOGRO", "SUE\u00d1O", "VALOR", "MENTE", "DESEO", "IDEAS", "RAZON", "LOGIC", "ETHOS", "PATHOS",
+        "MITOS", "CREER", "FE", "ALMAS", "ESPIR", "SANTO", "DIVIN", "SAGRA", "TEMPL", "ALTAR",
+        "PENSAR", "SABER", "DUDA", "ERROR", "CERTE", "VERDA", "FALSO", "MITAD", "TOTAL", "PARTE",
+        "CAUSA", "EFECT", "TIEMP", "ESPAC", "FORMA", "FONDO", "SERID", "NADA", "ALGO", "TODO",
+        "BUENO", "MALO", "JUSTO", "MORAL", "ETICA", "LEYES", "NORMA", "ORDEN", "CAOS", "AZAR",
+        "SUERT", "DESTI", "SIGNO", "SIMBO", "ICONO", "MARCA", "SE\u00d1AL", "CLAVE", "SECRE", "MISTE",
+        "ENIGM", "SABIO", "IGNOR", "NECEA", "GENIO", "TALEN", "ARTE", "POESI", "PROSA", "DRAMA"
+      ]
+    },
+    {
+      "numero": 10,
+      "nombre": "Nivel 10: Clima",
+      "precio": 800,
+      "palabras": [
+        "VIENTO", "NIEVE", "TRAMO", "RAYOS", "NUBES", "LLUVIA", "BRUMA", "NIEBL", "SMOG", "HUMOS",
+        "CALOR", "FRIO", "TEMPE", "GRADO", "FRENT", "MASAS", "AIRE", "OZONO", "SOLAR", "LUNAR",
+        "BRISA", "RACHA", "VRELO", "TORME", "CICLO", "MONSO", "TYPHO", "HURAC", "TORNAD", "SISMOS",
+        "MAREO", "OLAS", "SURF", "PLAYA", "DUNA", "ARENA", "POLVO", "CALIMA", "SEQUIA", "ARIDID",
+        "HUMED", "VAPOR", "ROCI", "ESCARCH", "HIELO", "GLACI", "ALUDI", "AVALA", "DESLI", "RIADA",
+        "INUND", "CRECI", "CAUCE", "RIOS", "LAGOS", "CHARC", "LODO", "BARRO", "TIERR", "SUELO",
+        "ASTRO", "ZENIT", "NADIR", "OESTE", "NORTE", "ESTED", "SUREO", "CLIMA", "ZONAS", "REGIO"
+      ]
+    },
+    {
+      "numero": 11,
+      "nombre": "Nivel 11: Complejo",
+      "precio": 1000,
+      "palabras": [
+        "BRUJA", "CRUEL", "NINJA", "ZURDO", "FLACO", "GORDO", "CHICO", "GRAN", "NUEVO", "VIEJO",
+        "SUTIL", "TENAZ", "VORAZ", "SABIO", "LOCO", "CORDID", "RARO", "COMUN", "UNICO", "TRIPL",
+        "DOBLE", "SUAVE", "DURO", "FLEXI", "RIGID", "TIBIO", "BRUSC", "MANSO", "FIERO", "SALVA",
+        "BRAVO", "OSADO", "TIMID", "COBAR", "DULCE", "AGRIO", "AMARG", "SALAD", "SOSID", "PICA",
+        "RICO", "POBRE", "AVARO", "PRODI", "NOBLE", "PLEBE", "SERVI", "LIBRE", "PRESO", "REHEN",
+        "SOCIO", "RIVAL", "ALIAD", "ENEMI", "AMIGO", "FALSO", "FIEL", "LEAL", "TRAID", "INGRA",
+        "JUSTO", "LEGAL", "ILEGA", "PENAL", "CIVIL", "FISCA", "JURID", "LEGIS", "VOTAR", "ELEGID"
+      ]
+    },
+    {
+      "numero": 12,
+      "nombre": "Nivel 12: Avanzado",
+      "precio": 1200,
+      "palabras": [
+        "AMBAR", "OXIDO", "XILON", "QUARK", "ZENIT", "NADIR", "AZIMU", "RADIA", "LOGAR", "ALGEB",
+        "MATRI", "VECTOR", "TENSOR", "COPIA", "CLONA", "MUTAR", "GENEX", "ADNID", "ARNID", "VIRUS",
+        "PRION", "TOXID", "VENEN", "SUERO", "VACUN", "DOSIS", "PILLS", "REMED", "CURAR", "SANAR",
+        "DOLOR", "FIEBR", "CHILL", "SPASM", "COMA", "TRAUM", "SHOCK", "PANIC", "FOBIA", "MANIA",
+        "LOGIA", "GRAFO", "METRO", "SCOPO", "CRONO", "TERMO", "BARO", "HIDRO", "AERO", "GEOID",
+        "BIOID", "ZOOID", "PHYTO", "MONER", "FUNGI", "PROTI", "VIRAL", "BACTE", "ARCHE", "PLASM",
+        "CYTO", "NUCLE", "MEMBR", "PARED", "CLORO", "MITOD", "GOLGI", "RIBOE", "LISOD", "VACUOL"
+      ]
+    },
+    {
+      "numero": 13,
+      "nombre": "Nivel 13: Maestro",
+      "precio": 1500,
+      "palabras": [
+        "KAFKA", "SUTIL", "TENAZ", "VORAZ", "SABIO", "ETHOS", "PATHOS", "LOGOS", "MYTHOS", "GNOSI",
+        "PRAXI", "THEOR", "DOGMA", "AXIOM", "THESE", "LEMA", "COROL", "SCHEM", "MODEL", "PARAID",
+        "SINTA", "SEMAD", "PRAGM", "FONET", "MORPH", "LEXIC", "GLOSS", "TEXTO", "DISCU", "NARRA",
+        "POESI", "PROSA", "DRAMA", "LYRIC", "EPICA", "SATIR", "FARSA", "OPERA", "BALLE", "MUSIC",
+        "PAINT", "SCULP", "ARCHI", "FOTO", "CINEM", "RADIO", "TELEV", "MEDIA", "PRESS", "JOURN",
+        "CRITI", "REVIE", "ESSAY", "PAPER", "THESI", "BOOKS", "MAGAZ", "COMIC", "MANGA", "ANIME",
+        "GAMES", "PLAYE", "SCORE", "LEVEL", "QUEST", "GUILD", "PARTY", "CLANX", "TEAMX", "MATCH"
+      ]
+    },
+    {
+      "numero": 14,
+      "nombre": "Nivel 14: Absoluto",
+      "precio": 2000,
+      "palabras": [
+        "FENIX", "KRYPT", "XENON", "ARGON", "NEON", "RADON", "FLUOR", "CLORO", "BROMO", "YODO",
+        "ASTATO", "HELIO", "LITIO", "BERIL", "BORID", "CARBO", "NITRO", "OXIGE", "SODIO", "MAGNE",
+        "ALUMI", "SILIC", "FOSFO", "AZUFR", "POTAS", "CALCI", "SCAND", "TITAN", "VANAD", "CROMO",
+        "MANGA", "HIERR", "COBAL", "NIQUE", "COBRE", "ZINCD", "GALIO", "GERMA", "ARSEN", "SELEN",
+        "RUBID", "ESTRO", "YTRIO", "ZIRCO", "NIOBI", "MOLIB", "TECHNET", "RUTHE", "RHODI", "PALLA",
+        "PLATA", "CADMI", "INDIO", "ESTA\u00d1O", "ANTIM", "TELUR", "XENON", "CESIO", "BARIO", "LANTA",
+        "CERIO", "PRASE", "NEODY", "PROME", "SAMAR", "EUROP", "GADOL", "TERBI", "DYSPR", "HOLMI"
+      ]
+    }
+  ]
+}
